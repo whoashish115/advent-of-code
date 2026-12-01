@@ -1,0 +1,10 @@
+# Advent of Code 2026
+
+My cute and loyal (^◕.◕^) solutions for [Advent of Code 2026](https://adventofcode.com/2026), a December programming challenge with two puzzle parts per day. I write the solutions in C++23 and build them with `g++ -std=c++23`. 
+Each day has its own folder. The C++ source file is named after the puzzle, and the day's README contains the problem details. Day 1, Dusty Shed, includes a single program for both parts. 
+
+## Solutions
+
+| Day | Puzzle | Files |
+| --- | --- | --- |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Day 1](day-01/) |
