@@ -8,3 +8,4 @@ Each day has its own folder. The C++ source file is named after the puzzle, and 
 | Day | Puzzle | Files |
 | --- | --- | --- |
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Day 1](day-01/) |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Day 2](day-02/) |
