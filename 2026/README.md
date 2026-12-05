@@ -11,3 +11,4 @@ Each day has its own folder. The C++ source file is named after the puzzle, and 
 | 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Day 2](day-02/) |
 | 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [Day 3](day-03/) |
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [Day 4](day-04/) |
+| 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | [Day 5](day-05/) |
