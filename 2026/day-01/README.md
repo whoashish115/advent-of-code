@@ -53,3 +53,5 @@ While they're loaded onto the train, you go to help the Elves looking for the re
 
 This time, you'll need to identify the *three least common* IDs in the list. In the example list above, the three least common IDs are *`45`*, *`78`*, and *`55`*; these multiply together to produce *`193050`*.
 
+
+[Official Advent of Code puzzle](https://adventofcode.com/2026/day/1)

@@ -67,3 +67,6 @@ Here are a few more examples:
 - The program `vrvbvg` could be rearranged into rvvvbg, a total distance of 33.
 - The program `groovyyoyo` could be rearranged for a total distance of 55.
 - The program `roygbvroygbvroygbv` could be rearranged for a total distance of 103.
+
+
+[Official Advent of Code puzzle](https://adventofcode.com/2026/day/2)

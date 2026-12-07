@@ -195,3 +195,5 @@ This map contains *`196`* squares:
 
 Analyze your map again. Allowing for rotated squares, *how many squares does the map contain?*
 
+
+[Official Advent of Code puzzle](https://adventofcode.com/2026/day/3)

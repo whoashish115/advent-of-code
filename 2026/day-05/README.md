@@ -67,3 +67,5 @@ Consider the above example again. Starting from `0`, you could obtain many diffe
 
 *What is the sum of every number reachable in any number of button presses?*
 
+
+[Official Advent of Code puzzle](https://adventofcode.com/2026/day/5)
