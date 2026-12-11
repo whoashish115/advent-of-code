@@ -17,3 +17,4 @@ Each day has its own folder. The C++ source file is named after the puzzle, and 
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | [Day 8](day-08/) |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [Day 9](day-09/) |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | [Day 10](day-10/) |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [Day 11](day-11/) |
