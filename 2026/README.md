@@ -3,6 +3,24 @@
 My cute and loyal (^◕.◕^) solutions for [Advent of Code 2026](https://adventofcode.com/2026), a December programming challenge with two puzzle parts per day. I write the solutions in C++23 and build them with `g++ -std=c++23`. 
 Each day has its own folder. The C++ source file is named after the puzzle, and the day's README contains the problem details. Day 1, Dusty Shed, includes a single program for both parts. 
 
+```text
+      *               .            *                 .          *
+             _.._                     /\      /\
+    .      .'    '.           /\     /  \_/\_/  \          .
+           '._.._.'          /  \___/   /  \     \
+                    /\      /______/___/____\_____\
+       /\          /__\                                      *
+      /__\         /__\              o  o             __/\__
+      /__\          ||                  o  o         /______\
+       ||      .                            o        |SANTA'S|
+   __________    __________       ___      __        |  SHOP |
+  | []    [] |  | []    [] |   __|[_]|____|  |__     | .--.  |
+  |__________|--|__________|--|_________________\_  _|_|__|__|_
+    O-O  O-O      O-O  O-O      O--O       O--O
+  ==============================================================
+  _|__|__|__|__|__|__|__|__|__|__|__|__|__|__|__|__|__|__|__|__|_
+```
+
 ## Solutions
 
 | Day | Puzzle | Files |
@@ -18,3 +36,4 @@ Each day has its own folder. The C++ source file is named after the puzzle, and 
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [Day 9](day-09/) |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | [Day 10](day-10/) |
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [Day 11](day-11/) |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | [Day 12](day-12/) |
